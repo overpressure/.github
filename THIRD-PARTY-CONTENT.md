@@ -13,7 +13,7 @@ the issues. This page describes how the project works. It isn't legal advice.
   a release, an issue, a pull request or the chat.
 - A headset's own files reach its system from the owner's own headset at the install, and stay on that
   headset. The PICO 4's
-  [distribution.md](https://github.com/overpressure/phoenix/blob/main/docs/distribution.md) lists each file and
+  [distribution.md](https://github.com/overpressure/phoenix/blob/main/docs/internals/distribution.md) lists each file and
   where it comes from.
 - An owner's backups and built images hold vendor files. They are the owner's own copies and stay private.
 
