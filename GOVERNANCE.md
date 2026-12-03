@@ -72,6 +72,6 @@ No released tag moves or disappears.
    linux, its folders and CODEOWNERS entries in packages, its row in the organization's profile
    ([profile/README.md](profile/README.md)); after its first release, its entry in overpressure's catalogue and CI.
 4. The headset follows
-   [docs/adding-a-headset.md](https://github.com/overpressure/overpressure/blob/main/docs/adding-a-headset.md),
-   whose [organization's part](https://github.com/overpressure/overpressure/blob/main/docs/adding-a-headset.md#the-organizations-part)
+   [docs/develop/adding-a-headset.md](https://github.com/overpressure/overpressure/blob/main/docs/develop/adding-a-headset.md),
+   whose [organization's part](https://github.com/overpressure/overpressure/blob/main/docs/develop/adding-a-headset.md#the-organizations-part)
    lists every step of 2 and 3 with its settings.
