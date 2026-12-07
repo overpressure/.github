@@ -56,8 +56,19 @@ No released tag moves or disappears.
 - Actions: GitHub's own and those listed in the organization's settings (astral-sh/setup-uv,
   lycheeverse/lychee-action), pinned by commit. Workflows get a read-only token by default; they may open pull
   requests (the Layers workflow does). Fork pull requests from first-time contributors wait for approval.
-- One secret: the access token of Goggles, the project's bot on Matrix, in overpressure/matrix's environment
-  `matrix`, which only that repository's workflows on `main` get. CI uses its own token.
+- Secrets, each only where one workflow needs it; CI uses its own token:
+  - overpressure/matrix, environment `matrix`: the access token of Goggles, the project's bot on Matrix.
+  - overpressure/overpressure: the app updater's signing key and its password (releases); in environment
+    `winget` the GitHub token of Goggles, which submits the Windows installer to winget; in environment `aur`
+    the SSH key that publishes the AUR packages.
+  - overpressure/phoenix: the key that signs each release's update.
+
+  An environment's secret reaches only workflows on `main` (`matrix`) or on `main` and the release tags (`winget`,
+  `aur`).
+- Money: the organization's [GitHub Sponsors](https://github.com/sponsors/overpressure), run by its owners. It
+  pays the project's running costs and the next headsets to bring up. Every repository has *Sponsorships* on
+  (Settings, Features), so that it shows the Sponsor button from this repository's FUNDING.yml; a new repository
+  too.
 
 ## A new headset joins
 

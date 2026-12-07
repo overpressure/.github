@@ -21,3 +21,6 @@ requests and new headsets to [overpressure/overpressure](https://github.com/over
 
 **Chat:** [#overpressure:matrix.org](https://matrix.to/#/#overpressure:matrix.org), a Matrix space with rooms for
 help, each headset and development. Questions and talk go there; bugs and features stay in the issues.
+
+**Sponsor:** [GitHub Sponsors](https://github.com/sponsors/overpressure), the project's tip jar for its running
+costs and the next headsets.
